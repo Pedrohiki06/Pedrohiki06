@@ -3,7 +3,7 @@
 # Pedro Hiki Orgolini Arizawa
 
 **Sistemas de Informação · Universidade Federal de Viçosa (UFV-CRP)**  
-Foco em **Banco de Dados**, **SQL** e fundamentos de computação | **Disponível para estágio**
+Interesse em **Banco de Dados** e **SQL**, com flexibilidade para atuar em outras áreas conforme a demanda | **Disponível para estágio**
 
 [![Email](https://img.shields.io/badge/Email-pedroarizawa%40gmail.com-1E3A5F?style=flat-square&logo=gmail&logoColor=white)](mailto:pedroarizawa@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Pedrohiki06-1E3A5F?style=flat-square&logo=github&logoColor=white)](https://github.com/Pedrohiki06)
@@ -17,15 +17,17 @@ Foco em **Banco de Dados**, **SQL** e fundamentos de computação | **Disponíve
 
 ### Resumo
 
-Graduando em **Sistemas de Informação** pela **Universidade Federal de Viçosa — Campus Rio Paranaíba (UFV-CRP)**, com interesse direcionado à área de **Banco de Dados** e base sólida em algoritmos, estruturas de dados e lógica de programação. Possuo experiência acadêmica como **monitor de Programação em C**, atuando no apoio técnico a estudantes e na análise e depuração de código. Busco uma oportunidade de **estágio** para aplicar esses fundamentos em projetos reais, evoluir em modelagem e consulta de dados e colaborar em ambiente de desenvolvimento.
+Graduando em **Sistemas de Informação** pela **Universidade Federal de Viçosa — Campus Rio Paranaíba (UFV-CRP)**. Tenho maior afinidade e interesse pela área de **Banco de Dados**, mas mantenho perfil versátil e disposição para aprender e atuar em outras frentes de tecnologia conforme as necessidades do projeto e da equipe.
+
+Com experiência como **monitor de Programação em C**, desenvolvi base sólida em algoritmos, estruturas de dados, lógica de programação e depuração de código. Busco uma oportunidade de **estágio** para aplicar esses conhecimentos na prática, contribuir em equipe e evoluir tecnicamente em um ambiente profissional.
 
 ---
 
 ### Experiência Acadêmica
 
 **Monitor de Programação em C** · *UFV — Campus Rio Paranaíba*
-- Apoio técnico a estudantes na resolução de problemas, lógica de programação e implementação em linguagem C.
-- Auxílio na leitura, análise e depuração de código, desenvolvendo comunicação objetiva e diagnóstico de erros.
+- Apoio técnico a estudantes em lógica de programação, estruturas básicas e implementação em linguagem C.
+- Auxílio na leitura, análise e depuração de código, desenvolvendo raciocínio estruturado e comunicação objetiva.
 
 ---
 
@@ -40,10 +42,11 @@ Graduando em **Sistemas de Informação** pela **Universidade Federal de Viçosa
 
 ### Competências Técnicas
 
-| Área | Tecnologias |
+| Área | Tecnologias e Conhecimentos |
 | :--- | :--- |
 | **Banco de Dados** | ![SQL](https://img.shields.io/badge/SQL-1E3A5F?style=flat-square) |
 | **Linguagens** | ![C](https://img.shields.io/badge/C-1E3A5F?style=flat-square&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-1E3A5F?style=flat-square&logo=cplusplus&logoColor=white) ![Java](https://img.shields.io/badge/Java-1E3A5F?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-1E3A5F?style=flat-square&logo=python&logoColor=white) |
+| **Fundamentos** | Algoritmos · Estruturas de Dados · Lógica de Programação · Linguagens Formais e Autômatos |
 | **Versionamento** | ![Git](https://img.shields.io/badge/Git-1E3A5F?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-1E3A5F?style=flat-square&logo=github&logoColor=white) |
 | **Idiomas** | Português (nativo) · Inglês (básico) |
 
